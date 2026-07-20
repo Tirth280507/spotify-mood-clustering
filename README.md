@@ -77,19 +77,19 @@ This project was completed as part of an **Artificial Intelligence** course and 
 
 ### Elbow Method
 
-(Add Image Here)
+![alt text](images/Elbow_Method.png)
 
 ---
 
 ### Silhouette Score
 
-(Add Image Here)
+![alt text](images/Silhouette.png)
 
 ---
 
 ### PCA Cluster Visualization
 
-(Add Image Here)
+![alt text](images/pca_clusters.png)
 
 ---
 
