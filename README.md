@@ -1,16 +1,26 @@
-# Spotify Song Mood Clustering
+# 🎵 Spotify Song Mood Clustering using K-Means
 
-## Project Overview
+A Machine Learning project that applies **K-Means Clustering** to group Spotify songs based on their audio features. The project demonstrates how **unsupervised learning** can discover hidden patterns in music data without predefined mood labels.
 
-This project applies **unsupervised machine learning** to cluster Spotify songs based on their audio features.
+---
 
-The objective is to discover hidden patterns in songs without using predefined labels.
+## 📌 Project Overview
 
-## Dataset
+The objective of this project is to cluster Spotify songs with similar audio characteristics using the K-Means algorithm. Since the dataset does not contain mood labels, an **unsupervised learning** approach was used.
 
-Spotify Tracks Dataset
+This project was completed as part of an **Artificial Intelligence** course and also demonstrates how the trained clustering model could be integrated into a simple AI recommendation agent.
 
-Features used:
+---
+
+## 📂 Dataset
+
+- **Source:** Kaggle Spotify Tracks Dataset
+- **Total Songs:** 114,000
+- **Type:** Public Dataset
+
+### Features Used
+
+- Duration
 - Danceability
 - Energy
 - Loudness
@@ -20,20 +30,10 @@ Features used:
 - Liveness
 - Valence
 - Tempo
-- Duration
 
-## Machine Learning Workflow
+---
 
-- Data Loading
-- Data Exploration
-- Feature Selection
-- Data Scaling (StandardScaler)
-- Elbow Method
-- Silhouette Score
-- K-Means Clustering
-- PCA Visualization
-
-## Tools
+## 🛠 Technologies Used
 
 - Python
 - Pandas
@@ -41,7 +41,129 @@ Features used:
 - Matplotlib
 - Seaborn
 - Scikit-learn
+- Jupyter Notebook
 
-## Project Status
+---
 
-🚧 In Progress
+## 📊 Project Workflow
+
+1. Load the Spotify dataset
+2. Select relevant numerical features
+3. Scale the data using StandardScaler
+4. Find the optimal number of clusters using the Elbow Method
+5. Validate the clusters using the Silhouette Score
+6. Train the K-Means model
+7. Analyze cluster characteristics
+8. Visualize clusters using PCA
+
+---
+
+## 📈 Results
+
+- Successfully grouped songs into **5 clusters**
+- Optimal number of clusters determined using the **Elbow Method**
+- Cluster quality evaluated using the **Silhouette Score**
+- PCA used to visualize clusters in two dimensions
+
+---
+
+## 📷 Project Visualizations
+
+### Correlation Heatmap
+![alt text](images/Correlation_Between_Audio_Features.png)
+
+
+---
+
+### Elbow Method
+
+(Add Image Here)
+
+---
+
+### Silhouette Score
+
+(Add Image Here)
+
+---
+
+### PCA Cluster Visualization
+
+(Add Image Here)
+
+---
+
+## 🤖 AI Agent Concept
+
+The trained K-Means model can be integrated into a Spotify Recommendation Agent.
+
+The agent can:
+
+- Group similar songs
+- Recommend songs based on audio features
+- Support music recommendation decisions
+
+---
+
+## ⚠️ Limitations
+
+- Uses only audio features
+- Does not analyze song lyrics
+- Does not learn individual user preferences
+- New songs must be clustered before recommendation
+
+---
+
+## 🚀 Future Improvements
+
+- Include song lyrics
+- Use user listening history
+- Compare K-Means with DBSCAN and Hierarchical Clustering
+- Build a complete recommendation system
+
+---
+
+## 📁 Project Structure
+
+```
+spotify-mood-clustering/
+│
+├── data/
+├── images/
+├── notebooks/
+├── README.md
+├── requirements.txt
+└── .gitignore
+```
+
+---
+
+## ▶️ How to Run
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/Tirth280507/spotify-mood-clustering.git
+```
+
+2. Install the required packages
+
+```bash
+pip install -r requirements.txt
+```
+
+3. Open the notebook
+
+```
+notebooks/spotify_clustering.ipynb
+```
+
+4. Run all cells.
+
+---
+
+## 👨‍💻 Author
+
+Tirth Kishorbhai Chovatiya
+
+Artificial Intelligence Course Project
